@@ -26,7 +26,9 @@ State of TriGranzotGL
 |13|SubMp3 맥에서 실행안됨   |Not Implemented    |-   |-   |mac 환경이 없어서 테스트 불가함. ㅜ.ㅜ;|
 |14|이왕 이렇게 된거 addOn으로 계산기도 포함   |Not Implemented    |-   |-   |우선순위로 잡기가 애매함.|
 |15|git branch 기능 사용하면 가지치기 가능   |working    |-   |sigmak   |막상 가지쳐보니(SubMp3) 많이 번거롭게 변함 ...ㅜ.ㅜ;|
-|16|mp3 넣으셨는데, 이퀄라이져 추가   |Not Implemented        |-   |   |브금에 이퀄라이져를 어떻게 추가할지 막막함...ㅜ.ㅜ;|
+|16|mp3 넣으셨는데, 이퀄라이져 추가   |Not Implemented        |-   |-   |브금에 이퀄라이져를 어떻게 추가할지 막막함...ㅜ.ㅜ;|
+|17|마우스로 드래그해서 삼각형 돌리는거 해주세요|Not Implemented        |-   |-   |-|
+|18|휠돌리면 공이 굴러가는거 해주세요   |Not Implemented        |-   |-   |-|
 
  
 
