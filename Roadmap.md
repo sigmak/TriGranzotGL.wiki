@@ -7,7 +7,7 @@
 |2|roadmap 예시|     http://wiki.lazarus.freepascal.org/Roadmap     |
 
 ***
-TriGranzotGL URL
+State of TriGranzotGL
 ***
 |No| Item  | State  |Target   |Reponsible   |Comments   |
 |---|---|---|---|---|---|
