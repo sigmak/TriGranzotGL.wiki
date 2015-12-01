@@ -3,8 +3,8 @@
 ***
 |No| Comments  | URL  |
 |---|---|---|
-|1|마크다운에서 표그리기|http://www.tablesgenerator.com/markdown_tables   |
-|2|roadmap 예시|http://wiki.lazarus.freepascal.org/Roadmap   |
+|1|마크다운에서 표그리기 | http://www.tablesgenerator.com/markdown_tables   |
+|2|roadmap 예시 | http://wiki.lazarus.freepascal.org/Roadmap   |
 
 ***
 State of TriGranzotGL
