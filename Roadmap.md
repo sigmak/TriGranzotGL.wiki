@@ -1,3 +1,14 @@
+***
+참고 URL
+***
+|No|Comments | URL     |
+|---|---|---|
+|1|마크다운에서 표그리기|     http://www.tablesgenerator.com/markdown_tables     |
+|2|roadmap 예시|     http://wiki.lazarus.freepascal.org/Roadmap     |
+
+***
+TriGranzotGL URL
+***
 |No| Item  | State  |Target   |Reponsible   |Comments   |
 |---|---|---|---|---|---|
 |1|윈도우 창 띄워서 삼각형 그리기   |working   |0.0.0.1   |sigmak   |dev-c++'s opengl basic example    |
@@ -10,7 +21,7 @@
 |8|그리는거 애니메이션 처리   |Not Implemented |-   |-   |구상중임..   |
 |9|도막사라무 그거 소리도 나게 하기   |Not Implemented |-   |-   |무슨 말인지 아직 이해하지 못함.   |
 |10|GitHub 으로 gogo   |working    |0.0.0.1   |sigmak   |덕분에 처음부터 소스 다시 정리하게 됨. ㅜ.ㅜ;  |
-|11|이제 게임버전으로 발전   |Not Implemented    |-   |-   |누가 하나요? 바로 여러분...^^;  |
+|11|이제 게임버전으로 발전   |Not Implemented    |-   |-   |과연 그렇게 발전될지 아직은 확신이 안섬 |
 |12|그랑죠 소환은 별이고 이왕 하는 김에 나머지 애들 소환진도 요청   |Not Implemented    |-   |-   |무슨 말인지 아직 이해하지 못함.|
 |13|SubMp3 맥에서 실행안됨   |Not Implemented    |-   |-   |mac 환경이 없어서 테스트 불가함. ㅜ.ㅜ;|
 |14|이왕 이렇게 된거 addOn으로 계산기도 포함   |Not Implemented    |-   |-   |우선순위로 잡기가 애매함.|
