@@ -31,6 +31,7 @@ State of TriGranzotGL
 |18|휠돌리면 공이 굴러가는거 해주세요   |Not Implemented        |-   |-   |-|
 |19|계산기 액정크기를 8회분까지 볼 수 있도록 해주세요   |Not Implemented        |-   |-   |-|
 |20|계산기 특정 계산식을 입력하게되면 조은 짤을 보여주는 기능을 넣어주세요 예를들면 10을 3으로 나누면 함정카드가 발동된다거나..   |Not Implemented        |-   |-   |-|
+|21|계산기 게시판도 하나 붙여주세요   |Not Implemented        |-   |-   |-|
 
 
 
